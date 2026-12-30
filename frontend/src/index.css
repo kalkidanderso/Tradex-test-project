@@ -68,3 +68,22 @@ All colors MUST be HSL.
     @apply bg-background text-foreground;
   }
 }
+
+.market-ticker-track {
+  display: flex;
+  width: max-content;
+  animation: market-ticker-scroll 45s linear infinite;
+}
+
+.market-ticker-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes market-ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

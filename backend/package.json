@@ -6,8 +6,13 @@
     "node": ">=16.0.0"
   },
   "scripts": {
-    "start": "node init && node src/index.js",
-    "dev": "node init && node src/index.js"
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "jest --runInBand"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/__tests__/**/*.test.js"]
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.39.0",
@@ -19,7 +24,10 @@
     "request": "^2.88.2",
     "logkitx": "^1.0.0",
     "pino": "^8.17.2",
+    "ws": "^8.18.0",
     "zod": "^3.22.4"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
 }
